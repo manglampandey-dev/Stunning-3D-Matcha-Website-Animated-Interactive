@@ -1,0 +1,443 @@
+{
+  "version": "1.0",
+  "tool": "website_one_page",
+  "seed_url": "https://more-nutrition.webflow.io/",
+  "seed_origin": "https://more-nutrition.webflow.io:443",
+  "seed_host": "more-nutrition.webflow.io",
+  "final_url": "https://more-nutrition.webflow.io/?ff_seed=4",
+  "final_host": "more-nutrition.webflow.io",
+  "origin_lock_mode": "host_only",
+  "captured_at": "2026-02-22T04:53:58.009493Z",
+  "base_href_used": false,
+  "base_href_value": null,
+  "budgets": {
+    "max_pages": 1,
+    "max_assets": 200,
+    "max_assets_per_page": 200,
+    "max_redirects": 5,
+    "max_css_import_depth": 2,
+    "max_html_bytes": 2097152,
+    "max_css_bytes": 1048576,
+    "max_asset_bytes": 104857600,
+    "max_total_asset_bytes": 52428800
+  },
+  "budgets_used": {
+    "pages": 1,
+    "assets": 0,
+    "total_asset_bytes": 0
+  },
+  "counts": {
+    "html_pages": 1,
+    "assets_total": 100,
+    "assets_included": 0,
+    "assets_excluded": 100
+  },
+  "excluded": [
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/687ea845b6162b993ddd0020_Group%201%20(1).svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/688651ae6f6e0e5669c9d465_instagram.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/688651aeea8f52f9e4d418f2_tiktok.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/688655fd2fed5f707c038914_Layer_1%20(3).svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/689534f1390e42ee1492e9df_Group%2042.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68953755a9a7a338f1c66af8_2bc96c5443dd740a3309d483ae39d3da60cc7e2c-p-500.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68953755a9a7a338f1c66af8_2bc96c5443dd740a3309d483ae39d3da60cc7e2c.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68953a1b9a0c9299ece16c1e_check.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68953b9f3d54aaa40b14e92f_x.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68953da4d0d5f048beedcb6e_4d640528cda9b637c74a05194f165bad1f5131c0-p-500.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68953da4d0d5f048beedcb6e_4d640528cda9b637c74a05194f165bad1f5131c0.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/689541d1c4bb0b452cb46e3e_b525d1f05540193d88caa60b825b8887a650d649-p-500.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/689541d1c4bb0b452cb46e3e_b525d1f05540193d88caa60b825b8887a650d649.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/689541efc32332b4d96332e4_5aa593a5c181883619e1ec2e48b9a77009ae6ddd-p-500.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/689541efc32332b4d96332e4_5aa593a5c181883619e1ec2e48b9a77009ae6ddd.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/689734d5c258f310eceeeb26_Group%2097.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/689754d9448e952a9e6c0aeb_Alle-Produkte_f1ba7a0d-4d19-4202-af26-db495d4d8559_100x100%201.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/689754d9d94ba5b480581df7_Group%2084.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/6899e6d17cc0ae7334395045_Vector%20(5).svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/689b29bd3caff6492c34a95c_More-32.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/689b29bfa930eaca4af75a40_More-256.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/689b2b1554cf5d3d8dbbeb01_Group%20102.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/689b2b15a9a38cc10d995594_Group%2096.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/689b2b15baf850f5dbcaba37_Group%20106.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/689b2b15e9b7e50000f8cad0_Layer_1%20(5).svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/689b2b2738c618add8d9334b_Group%20104.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/689bad624fa04dfe23225ad3_Klarna_Payment_Badge%201.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/689bbc7e54e7ae27ef30fe2a_Layer_1%20(7).svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/689c4dc54e2bba0f8a77b238_Layer_1%20(9).svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/689c4ee13616a5bb6e89d831_Vector%20(6).svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/689c4f47af9547f0f5223089_Vector%20(7).svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/689c6da07704668cebe17120_Group%20150.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68a9a089d73e5cf84d4ded67_stage-sketch-arrow.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68ae178a30a512b269607fbe_icon-star-half.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68ae178a6c618dbc4bb25c48_icon-star.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68b0b1e2ae528702c898a058_pattern.png",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68b2211dbd022ef87bf8047a_payment_3-5-days-delivery.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68b2256a5ce0c9ca5c1aa015_payment_free-shipping.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68b2bdb3390600fa418ac907_icon-testimonial-star.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68b2c1be2762f3ffc1be06c5_icon-bubble-check.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68b2de0f2245f238d5eb3226_icon-arrow-right.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68b2de0fba88460ab65187e9_icon-arrow-left.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68b2e8120f5b95bfbd87aebf_testimonial-signature.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68b2fe215f8a5cce19bfe3f1_footer_product-bg-p-500.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68b2fe215f8a5cce19bfe3f1_footer_product-bg.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68b2fe215f8a5cce19bfe408_footer_product-bg-top-p-500.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68b2fe215f8a5cce19bfe408_footer_product-bg-top.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68b9b2bf0b05111fd229e95c_sequence-why-people-love-it.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68b9b2bfdc8daf0458376a72_sequence-why-people-arrow.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68b9fcc383366c0bb0fe9ca6_sequence-more-for-coffee-lovers.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68bb4a56d6965dfedaaf9bbb_sequence-vanilla-crumble.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68bb4d0addb7dabb6793ee05_sequence-vanilla-crumble-arrow.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68bb4ef605d3c803020c0a8c_sequence-strawberry-cheesecake.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68bb51400be6f0687f9cb522_sequence-strawberry-cheesecake-arrow.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68bb559a04860444181393aa_sequence-cookie.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68bb559a1333de45c53ee927_sequence-strawberry.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68c282d511f17f7c0e481521_more-m-logo.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68c321a0bcd661b9a1c1040e_free-shipping-mobile.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68c93e5ef2ba34cbfb878f82_slider-base-product-pack.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68c93e5ef45e668c761efd15_slider-base-product-visual.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68c948227a747d8be568507e_slider-plus.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68c94823659937fb4ddc9834_slider-signature-arrow.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68c94823c24b2c7988de3d7a_slider-signature.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68c958d0422452a42640ce1a_slider-flavour-strawberry-dose-p-500.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68c958d0422452a42640ce1a_slider-flavour-strawberry-dose.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68c958d08fd58d9f97c0a559_slider-flavour-strawberry-pack-p-500.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68c958d08fd58d9f97c0a559_slider-flavour-strawberry-pack.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68c9bd8833449d96f96a8b2f_slider-flavour-fudge-brownie-dose-p-500.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68c9bd8833449d96f96a8b2f_slider-flavour-fudge-brownie-dose.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68c9bd886d19ccf79464c844_slider-flavour-salted-caramel-pack-p-500.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68c9bd886d19ccf79464c844_slider-flavour-salted-caramel-pack.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68c9bd88dfdd73be537ddc99_slider-flavour-vanilla-perfection-dose-p-500.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68c9bd88dfdd73be537ddc99_slider-flavour-vanilla-perfection-dose.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68c9bd88efee0e997f4efce6_slider-flavour-vanilla-perfection-pack-p-500.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68c9bd88efee0e997f4efce6_slider-flavour-vanilla-perfection-pack.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68c9bd8966162a74314fbec6_slider-flavour-vanilla-choc-chip-pack-p-500.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68c9bd8966162a74314fbec6_slider-flavour-vanilla-choc-chip-pack.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68c9bd899ab270ca74992378_slider-flavour-fudge-brownie-pack-p-500.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68c9bd899ab270ca74992378_slider-flavour-fudge-brownie-pack.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68c9bd89c0ba63f9f1a0474f_slider-flavour-vanilla-choc-chip-dose-p-500.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68c9bd89c0ba63f9f1a0474f_slider-flavour-vanilla-choc-chip-dose.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68c9be3296b7aa51aad8dd5d_slider-flavour-salted-caramel-dose-p-500.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68c9be3296b7aa51aad8dd5d_slider-flavour-salted-caramel-dose.webp",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68d40d4b080c864fb3ec6e0f_youtube-svgrepo-com.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68d41a7021c95a7f4ce8cd14_4bb0c9727f3cc3cf72d4fe155fa50163_Real%20Matcha%2C%20Origin%20al%20Taste.svg",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/css/more-nutrition.shared.e35377ec8.min.css",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/js/more-nutrition.a9ba356d.f9d79368f06abced.js",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/gsap/3.14.2/CustomEase.min.js",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/gsap/3.14.2/DrawSVGPlugin.min.js",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/gsap/3.14.2/InertiaPlugin.min.js",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/gsap/3.14.2/ScrollTrigger.min.js",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/gsap/3.14.2/SplitText.min.js",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/gsap/3.14.2/gsap.min.js",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://cloud.umami.is/script.js",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=686c09a33211842a0ac0183d",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://morematcha.vercel.app/scripts/app.js",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://morematcha.vercel.app/styles/main.css",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://www.dl.dropboxusercontent.com/scl/fi/ccn1egi3ikhsytqhbfwsf/SnapInsta.to_AQMqh_lTfkPamg2Oj4zR5IUuybxe2H0drgz6Q3qUpgoxPo_ITsqHGGRXaA0tU8cn22XVNo6eJ6_jLGfS0eVkEWLwpgjarC1GYIj9qMI.mp4?rlkey=o6zx1vqe0g584o8pwb12e8ju3&st=yfiuwnbo&dl=0",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://www.dl.dropboxusercontent.com/scl/fi/sn5g0ke38hntd7qchzhn3/SnapInsta.to_AQO-6-wc7kGZhVWDEZdicSozaqoIGuwQNnyqUly6BQNAyHcK97qvkSA6nEpLa8FL7KCmUoUDdz_a4LW2v49v8UhQxv0XijkRGobU6Io.mp4?rlkey=tip5d5fx1nr0sbeegogs83i3a&st=xphiyn1m&dl=0",
+      "reason": "cross_origin_blocked"
+    },
+    {
+      "url": "https://www.dl.dropboxusercontent.com/scl/fi/vzjyqfr7i098s1e4f35fx/SnapInsta.to_AQN4zwHLLGQzUTUU7rkiWCayhvMlcD579UzW7eIdHgcwvbEXgqqX8JMZkSiqALpLD_bigNDJwwg7Geal33Ocpjl7VEbT4P2VvF-qIzo.mp4?rlkey=13n2hsdztyjfay5542poch07u&st=di2y9e7y&dl=0",
+      "reason": "cross_origin_blocked"
+    }
+  ],
+  "mapping": {},
+  "heuristics": {
+    "script_src_count": 10,
+    "meaningful_elements": 271,
+    "text_content_length": 3312
+  }
+}
